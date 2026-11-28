@@ -14,6 +14,6 @@ public class Hahmap {
         System.out.print(hm);
 
         // search
-        map.containsKey("USA")
+        // map.containsKey("USA")
     }
 }
