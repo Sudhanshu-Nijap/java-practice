@@ -61,5 +61,9 @@ public class ArrayType {
 
         System.out.println(currSum);
 
+        for (int val : marks) {
+            System.out.println(val);
+        }
+
     }
 }
